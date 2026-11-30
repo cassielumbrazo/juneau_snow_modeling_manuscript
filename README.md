@@ -8,7 +8,7 @@ organized for reference during review.
 The original files, broader analyses, and development workflows are available in
 the [snow_modeling_point repository](https://github.com/cassielumbrazo/snow_modeling_point).
 
-- `figures/`: Figure 1, 3, 4, and 5 notebooks, including the basemap comparison and presentation variants.
+- `figures/`: Publication and analysis notebooks. The earlier figure notebooks and basemap comparison are in `figures/in_review/`.
 - `figures/files/`: Exported figure PNG/PDF files; figure notebooks write new exports here.
 - `tables/`: Table 1 and 2 notebooks, including the `table2_lapserate.ipynb` variant.
 - `modeling/create_forcing/`: Six SNOWPACK forcing preparation notebooks, two per site. Filenames

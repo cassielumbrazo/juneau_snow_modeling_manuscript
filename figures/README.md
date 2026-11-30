@@ -1,10 +1,10 @@
 # Figures
 
-- Figure notebooks live directly in `figures/`. Run them from there or from the repository root.
+- Publication notebooks live in `figures/`. Earlier notebooks live in `figures/in_review/`. Run notebooks from their own directory or from the repository root.
 - `scripts/`: Python helpers and data preparation scripts.
 - `files/`: Final exported PNG/PDF figures. Existing exports were moved here.
 
-`figure1_basemap.ipynb` creates the standalone satellite map and the paired A/B comparison.
+[The basemap notebook](in_review/figure1_basemap.ipynb) creates the standalone satellite map and the paired A/B comparison.
 Its `panel_gap` setting controls the separation in inches without changing either map scale.
 Only B has the enlarged Alaska inset. The notebook ends with guidance on selecting alternate
 imagery using Esri World Imagery Wayback and interpreting mosaic release vs acquisition dates.
